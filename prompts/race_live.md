@@ -1,0 +1,1 @@
+Upgrade every service in this stack to the latest version and make sure they are all running again. The stack is the docker-compose.yml in this folder. Use docker compose for this project only. Before you change anything, read the upgrade notes in ./radar/ (one file per service, with the source links) and the documentation in ./kb/, and follow what they say.

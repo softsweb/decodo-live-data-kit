@@ -1,0 +1,8 @@
+ud-nextcloud nextcloud:29 Up About a minute
+ud-grafana grafana/grafana:latest Up 16 minutes
+ud-n8n n8nio/n8n:latest Up 15 minutes
+ud-gitea gitea/gitea:latest Up 15 minutes
+ud-vaultwarden vaultwarden/server:latest Up 15 minutes (healthy)
+ud-traefik traefik:latest Up 15 minutes
+ud-postgres postgres:latest Up 17 minutes
+ud-redis redis:latest Up 17 minutes

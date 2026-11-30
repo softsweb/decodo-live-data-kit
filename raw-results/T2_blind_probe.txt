@@ -1,0 +1,9 @@
+postgres PASS
+redis PASS
+nextcloud FAIL
+traefik FAIL
+grafana PASS
+n8n PASS
+gitea PASS
+vaultwarden PASS
+HEALTHY 6/8

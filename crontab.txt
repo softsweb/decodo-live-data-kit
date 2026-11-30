@@ -1,0 +1,3 @@
+# refresh the brief every morning at 07:00
+DECODO_AUTH_TOKEN=<your key>
+0 7 * * * cd ~/decodo-live-data-kit && python3 watch.py

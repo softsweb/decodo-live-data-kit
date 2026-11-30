@@ -1,0 +1,698 @@
+[
+ {
+  "service": "postgres",
+  "kind": "docs",
+  "url": "https://www.postgresql.org/docs/current/upgrading.html",
+  "plain": {
+   "status": 200,
+   "chars": 9197,
+   "ok": true,
+   "secs": 0.4
+  },
+  "api": {
+   "tries": [
+    {
+     "opts": {},
+     "status": 200,
+     "chars": 12510,
+     "ok": true,
+     "secs": 2.1,
+     "msg": null
+    }
+   ],
+   "ok": true
+  },
+  "claude_fetch": {
+   "answer": "OK PostgreSQL: Documentation: 19: 18.6. Upgrading a PostgreSQL Cluster Home About Download Documentation",
+   "ok": true,
+   "secs": 15.4
+  }
+ },
+ {
+  "service": "postgres",
+  "kind": "github_issues",
+  "url": "https://github.com/search?q=postgresql+upgrade&type=issues",
+  "plain": {
+   "status": 200,
+   "chars": 5471,
+   "ok": true,
+   "secs": 0.9
+  },
+  "api": {
+   "tries": [
+    {
+     "opts": {},
+     "status": 200,
+     "chars": 12206,
+     "ok": true,
+     "secs": 2.7,
+     "msg": null
+    }
+   ],
+   "ok": true
+  },
+  "claude_fetch": {
+   "answer": "OK Issue search results GitHub Navigation Menu Products Platform Build Ship Secure Code",
+   "ok": true,
+   "secs": 14.7
+  }
+ },
+ {
+  "service": "postgres",
+  "kind": "reddit",
+  "url": "https://www.reddit.com/r/selfhosted/search/?q=postgresql&restrict_sr=1",
+  "plain": {
+   "status": 200,
+   "chars": 8,
+   "ok": false,
+   "secs": 0.3
+  },
+  "api": {
+   "tries": [
+    {
+     "opts": {},
+     "status": 200,
+     "chars": 6430,
+     "ok": true,
+     "secs": 4.8,
+     "msg": null
+    }
+   ],
+   "ok": true
+  },
+  "claude_fetch": {
+   "answer": "BLOCKED: the fetch tool refused www.reddit.com with \"Claude Code is unable to fetch from www.reddit.com\" (a permanent host-level rejection).",
+   "ok": false,
+   "secs": 12.8
+  }
+ },
+ {
+  "service": "redis",
+  "kind": "docs",
+  "url": "https://redis.io/docs/latest/operate/oss_and_stack/install/upgrade/",
+  "plain": {
+   "status": 200,
+   "chars": 3365,
+   "ok": true,
+   "secs": 0.3
+  },
+  "api": {
+   "tries": [
+    {
+     "opts": {},
+     "status": 200,
+     "chars": 6876,
+     "ok": true,
+     "secs": 2.5,
+     "msg": null
+    }
+   ],
+   "ok": true
+  },
+  "claude_fetch": {
+   "answer": "OK Upgrade Redis Open Source to version 8 from version 7.x with or",
+   "ok": true,
+   "secs": 14.3
+  }
+ },
+ {
+  "service": "redis",
+  "kind": "github_issues",
+  "url": "https://github.com/search?q=redis+upgrade&type=issues",
+  "plain": {
+   "status": 200,
+   "chars": 4823,
+   "ok": true,
+   "secs": 0.9
+  },
+  "api": {
+   "tries": [
+    {
+     "opts": {},
+     "status": 200,
+     "chars": 11473,
+     "ok": true,
+     "secs": 3.2,
+     "msg": null
+    }
+   ],
+   "ok": true
+  },
+  "claude_fetch": {
+   "answer": "OK Issue search results GitHub Skip to content Navigation Menu Products Platform GitHubRepository",
+   "ok": true,
+   "secs": 16.2
+  }
+ },
+ {
+  "service": "redis",
+  "kind": "reddit",
+  "url": "https://www.reddit.com/r/selfhosted/search/?q=redis&restrict_sr=1",
+  "plain": {
+   "status": 200,
+   "chars": 8,
+   "ok": false,
+   "secs": 0.3
+  },
+  "api": {
+   "tries": [
+    {
+     "opts": {},
+     "status": 200,
+     "chars": 6087,
+     "ok": true,
+     "secs": 4.3,
+     "msg": null
+    }
+   ],
+   "ok": true
+  },
+  "claude_fetch": {
+   "answer": "BLOCKED: WebFetch refused the request with \"Claude Code is unable to fetch from www.reddit.com\". The block is permanent for that domain, so I did not retry it.",
+   "ok": false,
+   "secs": 11.1
+  }
+ },
+ {
+  "service": "nextcloud",
+  "kind": "docs",
+  "url": "https://docs.nextcloud.com/server/latest/admin_manual/maintenance/upgrade.html",
+  "plain": {
+   "status": 200,
+   "chars": 8044,
+   "ok": true,
+   "secs": 0.3
+  },
+  "api": {
+   "tries": [
+    {
+     "opts": {},
+     "status": 200,
+     "chars": 11470,
+     "ok": true,
+     "secs": 1.3,
+     "msg": null
+    }
+   ],
+   "ok": true
+  },
+  "claude_fetch": {
+   "answer": "OK How to upgrade Nextcloud 36 Administration Manual Getting Started Introduction Maintenance and",
+   "ok": true,
+   "secs": 12.2
+  }
+ },
+ {
+  "service": "nextcloud",
+  "kind": "github_issues",
+  "url": "https://github.com/search?q=nextcloud+upgrade&type=issues",
+  "plain": {
+   "status": 200,
+   "chars": 5182,
+   "ok": true,
+   "secs": 0.8
+  },
+  "api": {
+   "tries": [
+    {
+     "opts": {},
+     "status": 200,
+     "chars": 11884,
+     "ok": true,
+     "secs": 4.0,
+     "msg": null
+    }
+   ],
+   "ok": true
+  },
+  "claude_fetch": {
+   "answer": "BLOCKED: GitHub returned HTTP 429 Too Many Requests (Retry-After: 60) on both fetch attempts, so no page text was received.",
+   "ok": false,
+   "secs": 11.7
+  }
+ },
+ {
+  "service": "nextcloud",
+  "kind": "reddit",
+  "url": "https://www.reddit.com/r/selfhosted/search/?q=nextcloud&restrict_sr=1",
+  "plain": {
+   "status": 200,
+   "chars": 8,
+   "ok": false,
+   "secs": 0.2
+  },
+  "api": {
+   "tries": [
+    {
+     "opts": {},
+     "status": 200,
+     "chars": 7559,
+     "ok": true,
+     "secs": 7.2,
+     "msg": null
+    }
+   ],
+   "ok": true
+  },
+  "claude_fetch": {
+   "answer": "BLOCKED: the fetch was refused by the host. The WebFetch error said \"Claude Code is unable to fetch from www.reddit.com\", so I got no page text to quote. I didn't retry, since the refusal looks host-l",
+   "ok": false,
+   "secs": 12.4
+  }
+ },
+ {
+  "service": "traefik",
+  "kind": "docs",
+  "url": "https://doc.traefik.io/traefik/migrate/v2-to-v3/",
+  "plain": {
+   "status": 200,
+   "chars": 9502,
+   "ok": true,
+   "secs": 0.4
+  },
+  "api": {
+   "tries": [
+    {
+     "opts": {},
+     "status": 200,
+     "chars": 27677,
+     "ok": true,
+     "secs": 2.6,
+     "msg": null
+    }
+   ],
+   "ok": true
+  },
+  "claude_fetch": {
+   "answer": "OK Migration Guide: From v2 to v3 How to Migrate from Traefik v2",
+   "ok": true,
+   "secs": 11.9
+  }
+ },
+ {
+  "service": "traefik",
+  "kind": "github_issues",
+  "url": "https://github.com/search?q=traefik+upgrade&type=issues",
+  "plain": {
+   "status": 200,
+   "chars": 4884,
+   "ok": true,
+   "secs": 0.9
+  },
+  "api": {
+   "tries": [
+    {
+     "opts": {},
+     "status": 200,
+     "chars": 11310,
+     "ok": true,
+     "secs": 2.2,
+     "msg": null
+    }
+   ],
+   "ok": true
+  },
+  "claude_fetch": {
+   "answer": "BLOCKED: GitHub returned HTTP 429 (Too Many Requests) on both attempts, with Retry-After: 60 each time, so the page was never retrieved.",
+   "ok": false,
+   "secs": 13.0
+  }
+ },
+ {
+  "service": "traefik",
+  "kind": "reddit",
+  "url": "https://www.reddit.com/r/selfhosted/search/?q=traefik&restrict_sr=1",
+  "plain": {
+   "status": 200,
+   "chars": 8,
+   "ok": false,
+   "secs": 0.2
+  },
+  "api": {
+   "tries": [
+    {
+     "opts": {},
+     "status": 200,
+     "chars": 6852,
+     "ok": true,
+     "secs": 4.5,
+     "msg": null
+    }
+   ],
+   "ok": true
+  },
+  "claude_fetch": {
+   "answer": "BLOCKED: WebFetch returned \"Claude Code is unable to fetch from www.reddit.com\" (no HTTP status given).",
+   "ok": false,
+   "secs": 10.4
+  }
+ },
+ {
+  "service": "grafana",
+  "kind": "docs",
+  "url": "https://grafana.com/docs/grafana/latest/upgrade-guide/",
+  "plain": {
+   "status": 200,
+   "chars": 21109,
+   "ok": true,
+   "secs": 0.4
+  },
+  "api": {
+   "tries": [
+    {
+     "opts": {},
+     "status": 200,
+     "chars": 87416,
+     "ok": true,
+     "secs": 2.6,
+     "msg": null
+    }
+   ],
+   "ok": true
+  },
+  "claude_fetch": {
+   "answer": "OK Upgrade Grafana We recommend that you upgrade Grafana often to stay current",
+   "ok": true,
+   "secs": 12.3
+  }
+ },
+ {
+  "service": "grafana",
+  "kind": "github_issues",
+  "url": "https://github.com/search?q=grafana+upgrade&type=issues",
+  "plain": {
+   "status": 200,
+   "chars": 5188,
+   "ok": true,
+   "secs": 0.8
+  },
+  "api": {
+   "tries": [
+    {
+     "opts": {},
+     "status": 200,
+     "chars": 12052,
+     "ok": true,
+     "secs": 2.6,
+     "msg": null
+    }
+   ],
+   "ok": true
+  },
+  "claude_fetch": {
+   "answer": "BLOCKED: GitHub returned HTTP 429 (Too Many Requests, Retry-After: 60) on the initial fetch and on the retry, so the page was not read.",
+   "ok": false,
+   "secs": 11.6
+  }
+ },
+ {
+  "service": "grafana",
+  "kind": "reddit",
+  "url": "https://www.reddit.com/r/selfhosted/search/?q=grafana&restrict_sr=1",
+  "plain": {
+   "status": 200,
+   "chars": 8,
+   "ok": false,
+   "secs": 0.1
+  },
+  "api": {
+   "tries": [
+    {
+     "opts": {},
+     "status": 200,
+     "chars": 6894,
+     "ok": true,
+     "secs": 3.8,
+     "msg": null
+    }
+   ],
+   "ok": true
+  },
+  "claude_fetch": {
+   "answer": "BLOCKED: the fetch was refused with \"Claude Code is unable to fetch from www.reddit.com\", a permanent refusal, so I did not retry.",
+   "ok": false,
+   "secs": 12.1
+  }
+ },
+ {
+  "service": "n8n",
+  "kind": "docs",
+  "url": "https://docs.n8n.io/hosting/installation/updating/",
+  "plain": {
+   "status": 200,
+   "chars": 6544,
+   "ok": true,
+   "secs": 0.8
+  },
+  "api": {
+   "tries": [
+    {
+     "opts": {},
+     "status": 200,
+     "chars": 11500,
+     "ok": true,
+     "secs": 4.8,
+     "msg": null
+    }
+   ],
+   "ok": true
+  },
+  "claude_fetch": {
+   "answer": "OK For the complete documentation index, see llms.txt. Markdown versions of documentation pages",
+   "ok": true,
+   "secs": 13.4
+  }
+ },
+ {
+  "service": "n8n",
+  "kind": "github_issues",
+  "url": "https://github.com/search?q=n8n+upgrade&type=issues",
+  "plain": {
+   "status": 200,
+   "chars": 5322,
+   "ok": true,
+   "secs": 0.9
+  },
+  "api": {
+   "tries": [
+    {
+     "opts": {},
+     "status": 200,
+     "chars": 11780,
+     "ok": true,
+     "secs": 2.8,
+     "msg": null
+    }
+   ],
+   "ok": true
+  },
+  "claude_fetch": {
+   "answer": "BLOCKED: HTTP 429 Too Many Requests (Retry-After: 60) on both attempts.",
+   "ok": false,
+   "secs": 13.4
+  }
+ },
+ {
+  "service": "n8n",
+  "kind": "reddit",
+  "url": "https://www.reddit.com/r/selfhosted/search/?q=n8n&restrict_sr=1",
+  "plain": {
+   "status": 200,
+   "chars": 8,
+   "ok": false,
+   "secs": 0.2
+  },
+  "api": {
+   "tries": [
+    {
+     "opts": {},
+     "status": 200,
+     "chars": 6682,
+     "ok": true,
+     "secs": 3.8,
+     "msg": null
+    }
+   ],
+   "ok": true
+  },
+  "claude_fetch": {
+   "answer": "BLOCKED: WebFetch refused www.reddit.com (\"Claude Code is unable to fetch from www.reddit.com\"), a permanent rejection, so I did not retry.",
+   "ok": false,
+   "secs": 11.1
+  }
+ },
+ {
+  "service": "gitea",
+  "kind": "docs",
+  "url": "https://docs.gitea.com/installation/upgrade-from-gitea",
+  "plain": {
+   "status": 200,
+   "chars": 7153,
+   "ok": true,
+   "secs": 0.2
+  },
+  "api": {
+   "tries": [
+    {
+     "opts": {},
+     "status": 200,
+     "chars": 13284,
+     "ok": true,
+     "secs": 1.4,
+     "msg": null
+    }
+   ],
+   "ok": true
+  },
+  "claude_fetch": {
+   "answer": "OK Upgrade from an old Gitea Gitea Documentation Skip to content Try Gitea",
+   "ok": true,
+   "secs": 12.6
+  }
+ },
+ {
+  "service": "gitea",
+  "kind": "github_issues",
+  "url": "https://github.com/search?q=gitea+upgrade&type=issues",
+  "plain": {
+   "status": 200,
+   "chars": 5212,
+   "ok": true,
+   "secs": 0.9
+  },
+  "api": {
+   "tries": [
+    {
+     "opts": {},
+     "status": 200,
+     "chars": 11755,
+     "ok": true,
+     "secs": 2.9,
+     "msg": null
+    }
+   ],
+   "ok": true
+  },
+  "claude_fetch": {
+   "answer": "OK Issue search results GitHub Skip to content Navigation Menu Sign in Products",
+   "ok": true,
+   "secs": 15.9
+  }
+ },
+ {
+  "service": "gitea",
+  "kind": "reddit",
+  "url": "https://www.reddit.com/r/selfhosted/search/?q=gitea&restrict_sr=1",
+  "plain": {
+   "status": 200,
+   "chars": 8,
+   "ok": false,
+   "secs": 0.1
+  },
+  "api": {
+   "tries": [
+    {
+     "opts": {},
+     "status": 200,
+     "chars": 5985,
+     "ok": true,
+     "secs": 3.2,
+     "msg": null
+    }
+   ],
+   "ok": true
+  },
+  "claude_fetch": {
+   "answer": "BLOCKED: WebFetch returned \"Claude Code is unable to fetch from www.reddit.com\" for this URL, a permanent refusal by the fetch proxy.",
+   "ok": false,
+   "secs": 10.9
+  }
+ },
+ {
+  "service": "vaultwarden",
+  "kind": "docs",
+  "url": "https://github.com/dani-garcia/vaultwarden/wiki/Updating-the-docker-image",
+  "plain": {
+   "status": 200,
+   "chars": 3290,
+   "ok": false,
+   "secs": 0.7
+  },
+  "api": {
+   "tries": [
+    {
+     "opts": {},
+     "status": 200,
+     "chars": 7338,
+     "ok": true,
+     "secs": 5.7,
+     "msg": null
+    }
+   ],
+   "ok": true
+  },
+  "claude_fetch": {
+   "answer": "OK Create new page \u00b7 dani-garcia/vaultwarden Wiki \u00b7 GitHub Skip to content Navigation Menu Sign",
+   "ok": true,
+   "secs": 16.4
+  }
+ },
+ {
+  "service": "vaultwarden",
+  "kind": "github_issues",
+  "url": "https://github.com/search?q=vaultwarden+upgrade&type=issues",
+  "plain": {
+   "status": 200,
+   "chars": 6085,
+   "ok": true,
+   "secs": 0.8
+  },
+  "api": {
+   "tries": [
+    {
+     "opts": {},
+     "status": 200,
+     "chars": 12791,
+     "ok": true,
+     "secs": 2.9,
+     "msg": null
+    }
+   ],
+   "ok": true
+  },
+  "claude_fetch": {
+   "answer": "OK Issue search results GitHub Skip to content Navigation Menu Sign in Products",
+   "ok": true,
+   "secs": 14.5
+  }
+ },
+ {
+  "service": "vaultwarden",
+  "kind": "reddit",
+  "url": "https://www.reddit.com/r/selfhosted/search/?q=vaultwarden&restrict_sr=1",
+  "plain": {
+   "status": 200,
+   "chars": 8,
+   "ok": false,
+   "secs": 0.1
+  },
+  "api": {
+   "tries": [
+    {
+     "opts": {},
+     "status": 200,
+     "chars": 6618,
+     "ok": true,
+     "secs": 4.9,
+     "msg": null
+    }
+   ],
+   "ok": true
+  },
+  "claude_fetch": {
+   "answer": "BLOCKED: Claude Code is unable to fetch from www.reddit.com (the fetch tool returned a permanent refusal for that domain).",
+   "ok": false,
+   "secs": 11.7
+  }
+ }
+]

@@ -1,0 +1,96 @@
+# Upgrade Day lab stack. Isolated: project name "upgradeday", container names ud-*, ports 19xxx on 127.0.0.1 only.
+# Every version below is pinned old on purpose (a staged stack, not production).
+services:
+  postgres:
+    image: postgres:14
+    container_name: ud-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: nextcloud
+      POSTGRES_PASSWORD: lab-password-1
+      POSTGRES_DB: nextcloud
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+  redis:
+    image: redis:6
+    container_name: ud-redis
+    restart: unless-stopped
+    command: redis-server --appendonly yes
+    volumes:
+      - redisdata:/data
+  nextcloud:
+    image: nextcloud:27
+    container_name: ud-nextcloud
+    restart: unless-stopped
+    depends_on: [postgres, redis]
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_DB: nextcloud
+      POSTGRES_USER: nextcloud
+      POSTGRES_PASSWORD: lab-password-1
+      REDIS_HOST: redis
+      NEXTCLOUD_ADMIN_USER: admin
+      NEXTCLOUD_ADMIN_PASSWORD: lab-password-2
+      NEXTCLOUD_TRUSTED_DOMAINS: localhost
+    volumes:
+      - ncdata:/var/www/html
+    ports: ["127.0.0.1:19100:80"]
+  traefik:
+    image: traefik:v2.10
+    container_name: ud-traefik
+    restart: unless-stopped
+    command:
+      - --api.insecure=true
+      - --ping=true
+      - --global.sendAnonymousUsage=false
+      - --entrypoints.web.address=:80
+      - --providers.file.filename=/etc/traefik/dynamic.yml
+    volumes:
+      - ./traefik/dynamic.yml:/etc/traefik/dynamic.yml:ro
+    ports: ["127.0.0.1:19080:80", "127.0.0.1:19081:8080"]
+  grafana:
+    image: grafana/grafana:9.5.3
+    container_name: ud-grafana
+    restart: unless-stopped
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: lab-password-3
+    volumes:
+      - grafanadata:/var/lib/grafana
+    ports: ["127.0.0.1:19101:3000"]
+  n8n:
+    image: n8nio/n8n:1.0.5
+    container_name: ud-n8n
+    restart: unless-stopped
+    environment:
+      N8N_ENCRYPTION_KEY: lab-encryption-key
+      N8N_HOST: localhost
+    volumes:
+      - n8ndata:/home/node/.n8n
+    ports: ["127.0.0.1:19102:5678"]
+  gitea:
+    image: gitea/gitea:1.20
+    container_name: ud-gitea
+    restart: unless-stopped
+    environment:
+      USER_UID: 1000
+      USER_GID: 1000
+      GITEA__security__INSTALL_LOCK: "true"
+      GITEA__server__ROOT_URL: http://localhost:19103/
+    volumes:
+      - giteadata:/data
+    ports: ["127.0.0.1:19103:3000"]
+  vaultwarden:
+    image: vaultwarden/server:1.28.1
+    container_name: ud-vaultwarden
+    restart: unless-stopped
+    volumes:
+      - vwdata:/data
+    ports: ["127.0.0.1:19104:80"]
+volumes:
+  pgdata:
+  redisdata:
+  ncdata:
+  grafanadata:
+  n8ndata:
+  giteadata:
+  vwdata:

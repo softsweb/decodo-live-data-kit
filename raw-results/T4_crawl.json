@@ -1,0 +1,75 @@
+{
+ "total_secs": 48.9,
+ "services": {
+  "traefik": {
+   "map_status": 200,
+   "map_links": 375,
+   "map_secs": 2.8,
+   "crawl_http": 202,
+   "crawl_id": "ead468c1-b349-4c75-a5bf-1a4aaf861aff",
+   "status": "done",
+   "discovered": 7,
+   "completed": 6,
+   "failed": 1,
+   "secs": 26.4,
+   "saved_pages": 6,
+   "saved_chars": 294578
+  },
+  "nextcloud": {
+   "map_status": 200,
+   "map_links": 45,
+   "map_secs": 4.1,
+   "crawl_http": 202,
+   "crawl_id": "377752d1-aa3f-4380-af27-c57f5f7da1ab",
+   "status": "done",
+   "discovered": 10,
+   "completed": 10,
+   "failed": 0,
+   "secs": 22.9,
+   "saved_pages": 10,
+   "saved_chars": 90812
+  },
+  "postgres": {
+   "map_status": 200,
+   "map_links": 29702,
+   "map_secs": 6.2,
+   "crawl_http": 202,
+   "crawl_id": "ca56b2b4-7976-4878-9673-ade61892616a",
+   "status": "done",
+   "discovered": 6,
+   "completed": 6,
+   "failed": 0,
+   "secs": 17.1,
+   "saved_pages": 6,
+   "saved_chars": 34773
+  },
+  "grafana": {
+   "map_status": 200,
+   "map_links": 23671,
+   "map_secs": 5.4,
+   "crawl_http": 202,
+   "crawl_id": "ef09556a-ba68-4509-83d5-3942335444dc",
+   "status": "done",
+   "discovered": 8,
+   "completed": 8,
+   "failed": 0,
+   "secs": 15.8,
+   "saved_pages": 8,
+   "saved_chars": 735716
+  },
+  "n8n": {
+   "map_status": 200,
+   "map_links": 1432,
+   "map_secs": 9.8,
+   "crawl_http": 202,
+   "crawl_id": "57a37d2d-59e0-4106-a3ec-b64b7b044037",
+   "status": "done",
+   "discovered": 1,
+   "completed": 1,
+   "failed": 0,
+   "secs": 19.4,
+   "saved_pages": 1,
+   "saved_chars": 11092
+  }
+ }
+}
